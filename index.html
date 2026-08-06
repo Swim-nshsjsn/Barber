@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vanguard | Barbearia Neon</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a id="brandLink" class="brand" href="index.html">VANGUARD</a>
+        <nav class="nav-links">
+          <a href="#servicos">Serviços</a>
+          <a href="#feedbacks">Feedbacks</a>
+          <a href="#galeria">Galeria</a>
+        </nav>
+        <div id="topbarActions" class="topbar-actions">
+          <a class="btn btn-outline-magenta" href="login.html">LOGIN</a>
+          <a class="btn btn-neon-magenta" href="cadastro.html">CADASTRO</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-panel neon-border-cyan">
+          <div>
+            <p class="eyebrow">Barbearia premium · cyberpunk</p>
+            <h1>Cortes modernos com energia de neon.</h1>
+            <p>Experiência exclusiva para quem quer estilo, precisão e presença.</p>
+            <div class="topbar-actions">
+              <a id="heroPrimaryCta" class="btn btn-neon-magenta" href="cadastro.html">Criar conta</a>
+              <a class="btn btn-outline-magenta" href="#servicos">Ver serviços</a>
+            </div>
+          </div>
+          <div class="hero-stat neon-border-pink">
+            <h3>+500 clientes</h3>
+            <p>Agendamento rápido, barbearia acolhedora e visual impecável.</p>
+          </div>
+        </section>
+
+        <section id="servicos" class="section-card">
+          <div class="section-heading">
+            <p class="eyebrow">Cortes e serviços</p>
+            <h2>O que oferecemos</h2>
+          </div>
+          <div id="servicosList" class="service-grid">
+            <article class="card service-card neon-border-pink">
+              <div class="image-crop-preview">
+                <img class="service-image-blur" src="https://images.unsplash.com/photo-1519019121902-3598d2c3b53b?auto=format&fit=crop&w=800&q=80" alt="" />
+                <img class="service-image service-image--crop" src="https://images.unsplash.com/photo-1519019121902-3598d2c3b53b?auto=format&fit=crop&w=800&q=80" alt="Corte masculino" />
+              </div>
+              <h3>Corte Masculino</h3>
+              <p>Estilo sharp com acabamento premium.</p>
+              <div class="card-price">R$ 60</div>
+              <a class="btn btn-neon-magenta agenda-link" href="cadastro.html">AGENDAR</a>
+            </article>
+            <article class="card service-card neon-border-cyan">
+              <div class="image-crop-preview">
+                <img class="service-image-blur" src="https://images.unsplash.com/photo-1622288432480-065ae7ee810b?auto=format&fit=crop&w=800&q=80" alt="" />
+                <img class="service-image service-image--crop" src="https://images.unsplash.com/photo-1622288432480-065ae7ee810b?auto=format&fit=crop&w=800&q=80" alt="Barba" />
+              </div>
+              <h3>Barba</h3>
+              <p>Barba definida com precisão artesanal.</p>
+              <div class="card-price">R$ 50</div>
+              <a class="btn btn-neon-magenta agenda-link" href="cadastro.html">AGENDAR</a>
+            </article>
+            <article class="card service-card neon-border-pink">
+              <div class="image-crop-preview">
+                <img class="service-image-blur" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="" />
+                <img class="service-image service-image--crop" src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80" alt="Corte e barba" />
+              </div>
+              <h3>Corte + Barba</h3>
+              <p>Combo completo para presença impecável.</p>
+              <div class="card-price">R$ 100</div>
+              <a class="btn btn-neon-magenta agenda-link" href="cadastro.html">AGENDAR</a>
+            </article>
+            <article class="card service-card neon-border-cyan">
+              <div class="image-crop-preview">
+                <img class="service-image-blur" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="" />
+                <img class="service-image service-image--crop" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="Corte infantil" />
+              </div>
+              <h3>Corte Infantil</h3>
+              <p>Atendimento acolhedor e moderno.</p>
+              <div class="card-price">R$ 50</div>
+              <a class="btn btn-neon-magenta agenda-link" href="cadastro.html">AGENDAR</a>
+            </article>
+          </div>
+        </section>
+
+        <section id="feedbacks" class="section-card">
+          <div class="section-heading">
+            <p class="eyebrow">Avaliações</p>
+            <h2>Feedbacks de clientes</h2>
+          </div>
+          <div id="feedbacksList" class="feedback-grid">
+            <article class="feedback-card neon-border-pink">
+              <div class="stars">★★★★★</div>
+              <p>“Corte impecável, ambiente premium e atendimento de primeira.”</p>
+              <strong>Lucas · Cliente</strong>
+            </article>
+            <article class="feedback-card neon-border-cyan">
+              <div class="stars">★★★★★</div>
+              <p>“A barba ficou perfeita e o espaço é muito estiloso.”</p>
+              <strong>Rafael · Cliente</strong>
+            </article>
+            <article class="feedback-card neon-border-pink">
+              <div class="stars">★★★★★</div>
+              <p>“Minha experiência foi ótima, recomendo demais.”</p>
+              <strong>Nina · Cliente</strong>
+            </article>
+            <article class="feedback-card neon-border-cyan">
+              <div class="stars">★★★★★</div>
+              <p>“Muito profissional e com acabamento impecável.”</p>
+              <strong>Thiago · Cliente</strong>
+            </article>
+          </div>
+        </section>
+
+        <section id="galeria" class="section-card">
+          <div class="section-heading">
+            <p class="eyebrow">Galeria</p>
+            <h2>Estilo que chama atenção</h2>
+          </div>
+          <div class="service-grid">
+            <div class="card neon-border-cyan"><h3>Precision Cut</h3><p>Linhas limpas e presença marcante.</p></div>
+            <div class="card neon-border-pink"><h3>Barba 3D</h3><p>Volume e definição em cada detalhe.</p></div>
+            <div class="card neon-border-cyan"><h3>Glow Style</h3><p>Visual moderno para todos os dias.</p></div>
+            <div class="card neon-border-pink"><h3>Look Premium</h3><p>Elegância e impacto em um só corte.</p></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/db.js"></script>
+    <script>
+      const loggedUser = JSON.parse(localStorage.getItem('logado') || 'null');
+      const topbarActions = document.getElementById('topbarActions');
+      const brandLink = document.getElementById('brandLink');
+      const heroPrimaryCta = document.getElementById('heroPrimaryCta');
+
+      if (brandLink) {
+        brandLink.href = loggedUser && !loggedUser.admin ? 'cliente.html' : 'index.html';
+      }
+
+      if (topbarActions) {
+        if (loggedUser && !loggedUser.admin) {
+          topbarActions.innerHTML = `
+            <a class="profile-pill-link" href="cliente.html">
+              <img class="avatar avatar-small" src="${loggedUser.foto || 'https://via.placeholder.com/72'}" alt="Foto do cliente" />
+              <span>${loggedUser.nome}</span>
+            </a>
+            <a class="btn btn-neon-magenta" href="cliente.html#agendamento">✂️ Agendar</a>
+          `;
+        } else if (loggedUser && loggedUser.admin) {
+          topbarActions.innerHTML = '<a class="btn btn-outline-magenta" href="admin.html">PAINEL</a>';
+        }
+      }
+
+      if (heroPrimaryCta) {
+        if (loggedUser && !loggedUser.admin) {
+          heroPrimaryCta.textContent = 'AGENDAR';
+          heroPrimaryCta.href = 'cliente.html#agendamento';
+        } else {
+          heroPrimaryCta.textContent = 'Criar conta';
+          heroPrimaryCta.href = 'cadastro.html';
+        }
+      }
+
+      // Renderização dinâmica dos serviços do localStorage
+      const servicosList = document.getElementById('servicosList');
+      if (servicosList) {
+        const servicos = JSON.parse(localStorage.getItem('servicos') || '[]');
+        if (servicos.length > 0) {
+          servicosList.innerHTML = servicos.map((s, idx) => {
+            const borderClass = idx % 2 === 0 ? 'neon-border-pink' : 'neon-border-cyan';
+            let imageHtml = '';
+
+            if (s.foto) {
+              const fitClass = s.imageFit === 'contain' ? 'service-image--full' : 'service-image--crop';
+              const zoom = (s.zoom || 100) / 100;
+              const posX = s.posX || 0;
+              const posY = s.posY || 0;
+
+              imageHtml = `
+                <div class="image-crop-preview">
+                  <img class="service-image-blur" src="${s.foto}" alt="Background" />
+                  <img class="service-image ${fitClass}" src="${s.foto}" alt="${s.nome}"
+                       style="transform: scale(${zoom}) translate(${posX}px, ${posY}px);" />
+                </div>
+              `;
+            } else {
+              imageHtml = `
+                <div class="image-crop-preview" style="align-items: center; justify-content: center;">
+                  <span class="hint">Sem imagem</span>
+                </div>
+              `;
+            }
+
+            return `
+              <article class="card service-card ${borderClass}">
+                ${imageHtml}
+                <h3>${s.nome}</h3>
+                <p>${s.duracao || ''}</p>
+                <div class="card-price">R$ ${s.preco}</div>
+                <a class="btn btn-neon-magenta agenda-link" href="cadastro.html">AGENDAR</a>
+              </article>
+            `;
+          }).join('');
+        }
+      }
+
+      document.querySelectorAll('.agenda-link').forEach((link) => {
+        link.href = loggedUser && !loggedUser.admin ? 'cliente.html#agendamento' : 'cadastro.html';
+      });
+    </script>
+  </body>
+</html>
